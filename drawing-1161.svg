@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000.0799999999999 541.58" width="100%" height="100%" role="img">
+  <rect width="100%" height="100%" fill="#ffffff" />
+  <g transform="translate(182.04 484.54) scale(1 -1)">
+    <path d="M 760 0 L 0 0 L 0 280 L 760 280 L 760 0 M 775 255 L 387.5 255 L 0 255 L -6 255 L -6 215 L 0 215 L 775 215 L 781 215 L 781 255 L 775 255 M 760 245 L 700 245 L 700 255 L 760 255 M 760 250 L 700 250 M 760 45 L 700 45 L 700 55 L 760 55 M 760 50 L 700 50 M 0 35 L 60 35 L 60 25 L 0 25 M 0 30 L 60 30 M 0 235 L 60 235 L 60 225 L 0 225 M 0 230 L 60 230 M 723.536 238.536 L 716.464 231.464 M 716.466 238.536 L 723.534 231.464 M 43.536 238.536 L 36.464 231.464 M 36.466 238.536 L 43.534 231.464 M -100 -20 L -100 300 M -120 0 L -60 0 M -120 280 L -60 280 M -107.071 7.071 L -92.929 -7.071 M -107.071 287.071 L -92.929 272.929 M -20 380 L 780 380 M 0 400 L 0 340 M 760 400 L 760 340 M 7.071 387.071 L -7.071 372.929 M 767.071 387.071 L 752.929 372.929" fill="none" stroke="#1f2937" stroke-width="1" vector-effect="non-scaling-stroke" />
+    <circle cx="720" cy="235" r="3" fill="none" stroke="#1f2937" stroke-width="1" vector-effect="non-scaling-stroke" /><circle cx="40" cy="235" r="3" fill="none" stroke="#1f2937" stroke-width="1" vector-effect="non-scaling-stroke" />
+  </g>
+  <g fill="#111827" font-family="Arial, Helvetica, sans-serif" text-anchor="start">
+    <text x="375.78999999999996" y="229.54000000000002" font-size="15">6</text><text x="918.04" y="272.18" font-size="22.5" transform="rotate(-90 918.04 272.18)">40</text><text x="37.03999999999999" y="378.5" font-size="22.5" transform="rotate(-90 37.03999999999999 378.5)">280</text><text x="528.08" y="59.54000000000002" font-size="22.5">760</text>
+  </g>
+</svg>

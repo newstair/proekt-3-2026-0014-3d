@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150.2 1147.6999999999998" width="100%" height="100%" role="img">
+  <rect width="100%" height="100%" fill="#ffffff" />
+  <g transform="translate(187.6 1085.1) scale(1 -1)">
+    <path d="M 875 60 L 853 60 L 853 45 L 830 45 L 830 22 L 815 22 L 815 0 L 35 0 L 35 22 L 20 22 L 20 25 L 0 25 L 0 855 L 20 855 L 20 875 L 810 875 L 810 855 L 853 855 L 853 840 L 875 840 L 875 60 M 831 40 L 425 40 L 19 40 L 19 56 L 831 56 L 831 40 M 0 83 L 55 83 L 55 77 L 0 77 M 0 80 L 55 80 M 0 803 L 55 803 L 55 797 L 0 797 M 0 800 L 55 800 M 78 875 L 78 820 L 72 820 L 72 875 M 75 875 L 75 820 M 758 875 L 758 820 L 752 820 L 752 875 M 755 875 L 755 820 M -100 -20 L -100 895 M -120 0 L -60 0 M -120 875 L -60 875 M -107.071 7.071 L -92.929 -7.071 M -107.071 882.071 L -92.929 867.929 M -20 975 L 895 975 M 0 995 L 0 935 M 875 995 L 875 935 M 7.071 982.071 L -7.071 967.929 M 882.071 982.071 L 867.929 967.929" fill="none" stroke="#1f2937" stroke-width="1" vector-effect="non-scaling-stroke" />
+    
+  </g>
+  <g fill="#111827" font-family="Arial, Helvetica, sans-serif" text-anchor="start">
+    <text x="1062.6" y="635.0999999999999" font-size="15" transform="rotate(-270 1062.6 635.0999999999999)">1_Tr6</text><text x="42.599999999999994" y="681.56" font-size="22.5" transform="rotate(-90 42.599999999999994 681.56)">875</text><text x="591.14" y="65.09999999999991" font-size="22.5">875</text>
+  </g>
+</svg>

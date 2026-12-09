@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1055.16 470.65999999999997" width="100%" height="100%" role="img">
+  <rect width="100%" height="100%" fill="#ffffff" />
+  <g transform="translate(184.07999999999998 411.58) scale(1 -1)">
+    <path d="M 0 205 L 812 205 L 812 0 L 0 0 L 0 205 M -100 -20 L -100 225 M -120 0 L -60 0 M -120 205 L -60 205 M -107.071 7.071 L -92.929 -7.071 M -107.071 212.071 L -92.929 197.929 M -20 305 L 832 305 M 0 325 L 0 265 M 812 325 L 812 265 M 7.071 312.071 L -7.071 297.929 M 819.071 312.071 L 804.929 297.929" fill="none" stroke="#1f2937" stroke-width="1" vector-effect="non-scaling-stroke" />
+    
+  </g>
+  <g fill="#111827" font-family="Arial, Helvetica, sans-serif" text-anchor="start">
+    <text x="39.079999999999984" y="343.03999999999996" font-size="22.5" transform="rotate(-90 39.079999999999984 343.03999999999996)">205</text><text x="556.12" y="61.579999999999984" font-size="22.5">812</text>
+  </g>
+</svg>
